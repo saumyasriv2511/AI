@@ -1,0 +1,19 @@
+# Core dependencies
+requests>=2.31.0
+PyPDF2>=3.0.0
+pandas>=2.0.0
+
+# Optional: For .env file support
+python-dotenv>=1.0.0
+
+# Optional: For enhanced PDF parsing (if PyPDF2 doesn't work well)
+# pdfplumber>=0.10.0
+# pypdf>=3.0.0
+
+# Optional: For better date handling
+python-dateutil>=2.8.2
+
+# Development dependencies (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
